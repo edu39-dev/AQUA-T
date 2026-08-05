@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-michroma {
+    font-family: 'Michroma', sans-serif;
+  }
+  .font-logo {
+    font-family: 'Michroma', sans-serif;
+  }
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .bg-navy-900 {
+    background-color: #0f172a;
+  }
+  .bg-navy-800 {
+    background-color: #1e293b;
+  }
+  .border-navy-700 {
+    border-color: #334155;
+  }
+  .text-aqua {
+    color: #7dd3fc;
+  }
+  .bg-aqua {
+    background-color: #7dd3fc;
+  }
+  .border-aqua {
+    border-color: #7dd3fc;
+  }
+  .glow-navy {
+    box-shadow: 0 0 20px rgba(15, 23, 42, 0.8);
+  }
+  .glow-aqua {
+    box-shadow: 0 0 12px rgba(125, 211, 252, 0.4);
+  }
+  .bg-mars-surface {
+    background: radial-gradient(circle at center, #1e293b 0%, #020617 100%);
+  }
+}
+
+/* Custom scrollbars and futuristic glow effects */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7dd3fc;
+}
+

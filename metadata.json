@@ -1,0 +1,6 @@
+{
+  "name": "AQUA-T",
+  "description": "화성에서 살아남을 나만의 기지를 미리 설계해보는 시뮬레이터",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
